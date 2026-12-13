@@ -53,7 +53,7 @@ local MCP client header configuration (for example, in `mcp_config.json`):
 {
   "mcpServers": {
     "spd": {
-      "url": "[https://d-mcp.spicebio.top/mcp](https://d-mcp.spicebio.top/mcp)",
+      "url": "https://d-mcp.spicebio.top/mcp",
       "headers": {
         "Authorization": "Bearer spd_your_token_here"
       }
