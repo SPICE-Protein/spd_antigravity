@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "spd",
+  "displayName": "SPICE Protein Database",
+  "version": "0.1.0",
+  "description": "Universal synthetic biology and protein evidence database: query native records, sequences, predicted folds, wet-lab validations, constructs, and federated catalogs.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Search SPD for GFP sequences, predicted folds, and wet-lab validation evidence",
+    "Find proteins in SPD matching this amino-acid sequence and trace their mutation lineage",
+    "Explore the relation subgraph around a protein, enzyme, or pathway in SPD"
+  ],
+  "author": {
+    "name": "SPICE-Protein",
+    "url": "https://github.com/SPICE-Protein"
+  },
+  "homepage": "https://d.spicebio.top",
+  "repository": "https://github.com/SPICE-Protein/spd",
+  "license": "Apache-2.0",
+  "keywords": [
+    "biology",
+    "protein",
+    "synthetic-biology",
+    "sequences",
+    "structures",
+    "validation",
+    "biobricks",
+    "pathways"
+  ]
+}
